@@ -2132,3 +2132,228 @@ select.form-input {
     top: -2.5rem;
   }
 }
+
+/* ==========================================================================
+   20. ADMIN BOOKING MANAGER DASHBOARD STYLES
+   ========================================================================== */
+.admin-link {
+  color: var(--slate-600) !important;
+  font-size: 0.85rem;
+  transition: color var(--transition-fast);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.admin-link:hover {
+  color: var(--primary) !important;
+}
+.admin-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+.admin-modal-card {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  max-width: 1000px;
+  width: 95%;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--slate-200);
+  transform: scale(0.9);
+  transition: transform var(--transition-normal);
+}
+
+.modal-overlay.active .admin-modal-card {
+  transform: scale(1);
+}
+
+.admin-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--slate-100);
+  padding-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.admin-dashboard-title {
+  font-size: 1.5rem;
+  color: var(--slate-900);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-dashboard-title svg {
+  width: 24px;
+  height: 24px;
+  color: var(--primary);
+}
+
+.admin-actions-bar {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.admin-table-container {
+  overflow-y: auto;
+  overflow-x: auto;
+  flex-grow: 1;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+  min-height: 250px;
+  background-color: var(--slate-50);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.88rem;
+}
+
+.admin-table th, .admin-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.admin-table th {
+  background-color: var(--slate-100);
+  font-weight: 700;
+  color: var(--slate-900);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.admin-table tr:hover {
+  background-color: var(--white);
+}
+
+.admin-badge-treatment {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--accent-light);
+  color: var(--accent);
+  display: inline-block;
+}
+
+.admin-btn-action {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white) !important;
+  transition: transform var(--transition-fast);
+  margin-right: 0.25rem;
+}
+
+.admin-btn-action:hover {
+  transform: scale(1.1);
+}
+
+.admin-btn-call {
+  background-color: var(--primary);
+}
+
+.admin-btn-whatsapp {
+  background-color: #25D366;
+}
+
+.admin-btn-delete {
+  background-color: var(--danger);
+}
+
+.admin-empty-state {
+  padding: 4rem 2rem;
+  text-align: center;
+  color: var(--slate-600);
+}
+
+.admin-empty-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--slate-300);
+  margin-bottom: 1rem;
+}
+
+/* passcode modal */
+.passcode-modal {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--slate-200);
+  transform: scale(0.9);
+  transition: transform var(--transition-normal);
+}
+
+.modal-overlay.active .passcode-modal {
+  transform: scale(1);
+}
+
+.passcode-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--primary);
+  margin: 0 auto 1rem;
+}
+
+.passcode-input {
+  width: 80%;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 0.4em;
+  padding: 0.5rem;
+  border-bottom: 2px solid var(--slate-300);
+  margin: 0 auto 1.5rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.passcode-input:focus {
+  border-color: var(--primary);
+}
+
+.passcode-error {
+  color: var(--danger);
+  font-size: 0.8rem;
+  margin-top: -1rem;
+  margin-bottom: 1.25rem;
+  display: none;
+}
+
+.btn-csv {
+  background-color: var(--secondary);
+  color: var(--white);
+}
+.btn-csv:hover {
+  background-color: var(--secondary-hover);
+}
+
+.admin-setup-note {
+  font-size: 0.8rem;
+  color: var(--slate-600);
+  background-color: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 0.75rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-top: 0.5rem;
+}
+

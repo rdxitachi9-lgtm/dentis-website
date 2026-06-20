@@ -195,7 +195,7 @@
       <!-- Hero Visual -->
       <div class="hero-visual reveal">
         <div class="hero-image-wrapper">
-          <img src="assets/dentists-team.png" alt="Dr Praveen Prasad and dental specialists at Nalanda Dental Clinic Patna" width="480" height="480">
+          <img src="assets/dentists-team.jpg" alt="Dr Praveen Prasad and dental specialists at Nalanda Dental Clinic Patna" width="480" height="480">
         </div>
         <div class="hero-bg-shapes">
           <div class="hero-shape-1"></div>
@@ -645,11 +645,11 @@
       <div class="gallery-grid">
         <!-- Case 1: Teeth Whitening -->
         <div class="gallery-item show reveal" data-category="whitening">
-          <div class="gallery-image-box" data-case="whitening" data-title="Laser Teeth Whitening Case Study" data-img-before="assets/teeth-whitening.png" data-img-after="assets/teeth-whitening.png">
+          <div class="gallery-image-box" data-case="whitening" data-title="Laser Teeth Whitening Case Study" data-img-before="assets/teeth-whitening.jpg" data-img-after="assets/teeth-whitening.jpg">
             <div class="gallery-compare">
               <!-- Using the generated smile picture. For visual comparison demo, we apply CSS filters to mock the "Before" look. -->
-              <img src="assets/teeth-whitening.png" class="gallery-compare-img gallery-compare-before" style="filter: saturate(0.5) sepia(0.3) brightness(0.95);" alt="Yellow stained teeth before treatment">
-              <img src="assets/teeth-whitening.png" class="gallery-compare-img gallery-compare-after" alt="Bright white teeth after laser whitening">
+              <img src="assets/teeth-whitening.jpg" class="gallery-compare-img gallery-compare-before" style="filter: saturate(0.5) sepia(0.3) brightness(0.95);" alt="Yellow stained teeth before treatment">
+              <img src="assets/teeth-whitening.jpg" class="gallery-compare-img gallery-compare-after" alt="Bright white teeth after laser whitening">
               <div class="gallery-compare-overlay">
                 <div class="gallery-zoom-icon">
                   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
@@ -688,10 +688,10 @@
 
         <!-- Case 3: Cosmetic Smile Makeover -->
         <div class="gallery-item show reveal" data-category="makeover">
-          <div class="gallery-image-box" data-case="makeover" data-title="Full Smile Makeover Case Study" data-img-before="assets/teeth-whitening.png" data-img-after="assets/teeth-whitening.png">
+          <div class="gallery-image-box" data-case="makeover" data-title="Full Smile Makeover Case Study" data-img-before="assets/teeth-whitening.jpg" data-img-after="assets/teeth-whitening.jpg">
             <div class="gallery-compare">
-              <img src="assets/teeth-whitening.png" class="gallery-compare-img gallery-compare-before" style="filter: contrast(1.1) brightness(0.85) sepia(0.15);" alt="Misaligned teeth representation">
-              <img src="assets/teeth-whitening.png" class="gallery-compare-img gallery-compare-after" alt="Perfect straight teeth smile transformation">
+              <img src="assets/teeth-whitening.jpg" class="gallery-compare-img gallery-compare-before" style="filter: contrast(1.1) brightness(0.85) sepia(0.15);" alt="Misaligned teeth representation">
+              <img src="assets/teeth-whitening.jpg" class="gallery-compare-img gallery-compare-after" alt="Perfect straight teeth smile transformation">
               <div class="gallery-compare-overlay">
                 <div class="gallery-zoom-icon">
                   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
@@ -1103,6 +1103,10 @@
       <div class="footer-bottom-links">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms & Conditions</a>
+        <span class="admin-link" id="admin-trigger">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Staff Portal
+        </span>
       </div>
     </div>
   </footer>
@@ -1127,6 +1131,74 @@
     <button class="float-btn float-top" id="float-top" data-tooltip="Scroll to Top">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
     </button>
+  </div>
+
+  <!-- Passcode Entry Modal -->
+  <div class="modal-overlay" id="passcode-overlay">
+    <div class="passcode-modal">
+      <svg class="passcode-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </svg>
+      <h3 class="success-title" style="font-size: 1.35rem; margin-bottom: 0.5rem; color: var(--slate-900);">Staff Access</h3>
+      <p class="success-desc" style="font-size: 0.85rem; margin-bottom: 1.5rem;">Please enter the clinic security passcode to view bookings.</p>
+      <input type="password" class="passcode-input" id="passcode-input" maxlength="5" placeholder="•••••">
+      <div class="passcode-error" id="passcode-error">Incorrect passcode. Try again.</div>
+      <div style="display: flex; gap: 0.5rem;">
+        <button class="btn btn-secondary" id="passcode-close" style="flex: 1; padding: 0.6rem; font-size: 0.9rem;">Cancel</button>
+        <button class="btn btn-primary" id="passcode-submit" style="flex: 1; padding: 0.6rem; font-size: 0.9rem;">Verify</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Bookings Dashboard Modal -->
+  <div class="modal-overlay" id="admin-dashboard-overlay">
+    <div class="admin-modal-card">
+      <div class="admin-dashboard-header">
+        <div class="admin-dashboard-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+          Appointment Bookings Manager
+        </div>
+        <div class="admin-actions-bar">
+          <button class="btn btn-secondary btn-csv" id="admin-export-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Export to CSV (Excel)
+          </button>
+          <button class="btn btn-secondary" id="admin-close-btn" style="padding: 0.5rem 1rem;">Close</button>
+        </div>
+      </div>
+
+      <!-- Bookings Table -->
+      <div class="admin-table-container">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Patient Name</th>
+              <th>Phone</th>
+              <th>Preferred Date</th>
+              <th>Treatment</th>
+              <th>Email</th>
+              <th>Message/Symptoms</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-bookings-tbody">
+            <!-- Dynamic rows will be inserted here -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Informational banner -->
+      <div class="admin-setup-note">
+        <strong>💡 Staff Sync Note:</strong> Bookings are currently stored securely in this browser's database. To sync bookings with a shared Google Sheet or receive immediate email alerts, refer to instructions inside <code>script.js</code>.
+      </div>
+    </div>
   </div>
 
   <!-- JavaScript Load -->
